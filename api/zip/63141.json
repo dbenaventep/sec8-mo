@@ -32,7 +32,7 @@
     "2027": {
       "label": "2027 (projected)",
       "source": "HUD Small Area FMR FY2027",
-      "note": "Provisional: the city/county had not published official 2027 payment standards as of the build date. These are HUD's FY2027 Small Area FMRs, which the authority has historically adopted within ~0-2%. The 5-bedroom figure is derived as 1.15x the 4-bedroom, per HUD's own formula."
+      "note": "SLHA has ADOPTED its 2027 payment standards (Resolution No. 3080, board meeting Oct 22 2026, effective Jan 1 2027; HUD confirmed an across-the-board increase). The exact per-ZIP schedule is not published online yet, so the figures shown are HUD's FY2027 Small Area FMRs \u2014 what SLHA adopts. Its 2026 standards tracked the FY2026 SAFMR within ~2% (not always to the dollar; up to ~$50), so treat these as a close projection until the official table is posted. The 5-bedroom figure is derived as 1.15x the 4-bedroom, per HUD's own formula."
     }
   },
   "neighborhood": {
@@ -49,6 +49,6 @@
     "payment_standards_2027": "HUD Small Area FMR FY2027",
     "neighborhood": "ACS 2024 5-year"
   },
-  "generated": "2026-11-02",
+  "generated": "2026-12-01",
   "disclaimer": "Unofficial. Payment standards for 2025/2026 are transcribed from the published Payment Standards PDFs; 2027 is provisional (projected from HUD FY2027 Small Area FMRs). Verify against the housing authority before relying on these figures."
 }

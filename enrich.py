@@ -191,10 +191,15 @@ def main():
             "label": f"{PROJECT_YEAR} (projected)",
             "source": f"HUD Small Area FMR FY{PROJECT_YEAR}",
             "note": (
-                f"Provisional: the city/county had not published official "
-                f"{PROJECT_YEAR} payment standards as of the build date. These "
-                f"are HUD's FY{PROJECT_YEAR} Small Area FMRs, which the authority "
-                f"has historically adopted within ~0-2%. The 5-bedroom figure is "
+                f"SLHA has ADOPTED its {PROJECT_YEAR} payment standards "
+                f"(Resolution No. 3080, board meeting Oct 22 2026, effective "
+                f"Jan 1 {PROJECT_YEAR}; HUD confirmed an across-the-board "
+                f"increase). The exact per-ZIP schedule is not published online "
+                f"yet, so the figures shown are HUD's FY{PROJECT_YEAR} Small "
+                f"Area FMRs — what SLHA adopts. Its {PROJECT_YEAR-1} standards "
+                f"tracked the FY{PROJECT_YEAR-1} SAFMR within ~2% (not always to "
+                f"the dollar; up to ~$50), so treat these as a close projection "
+                f"until the official table is posted. The 5-bedroom figure is "
                 f"derived as 1.15x the 4-bedroom, per HUD's own formula."
             ),
         }

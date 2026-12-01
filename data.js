@@ -1488,237 +1488,7 @@ const PAYMENT_DATA = {
     }
   },
   "zipMeta": {
-    "63135": {
-      "authority": "City of St. Louis Housing Authority (SLHA)",
-      "authorityShort": "SLHA",
-      "adopts_safmr": true
-    },
-    "63044": {
-      "authority": "City of St. Louis Housing Authority (SLHA)",
-      "authorityShort": "SLHA",
-      "adopts_safmr": true
-    },
-    "63147": {
-      "authority": "City of St. Louis Housing Authority (SLHA)",
-      "authorityShort": "SLHA",
-      "adopts_safmr": true
-    },
-    "63126": {
-      "authority": "City of St. Louis Housing Authority (SLHA)",
-      "authorityShort": "SLHA",
-      "adopts_safmr": true
-    },
-    "63134": {
-      "authority": "City of St. Louis Housing Authority (SLHA)",
-      "authorityShort": "SLHA",
-      "adopts_safmr": true
-    },
-    "63116": {
-      "authority": "City of St. Louis Housing Authority (SLHA)",
-      "authorityShort": "SLHA",
-      "adopts_safmr": true
-    },
-    "63117": {
-      "authority": "City of St. Louis Housing Authority (SLHA)",
-      "authorityShort": "SLHA",
-      "adopts_safmr": true
-    },
-    "63011": {
-      "authority": "City of St. Louis Housing Authority (SLHA)",
-      "authorityShort": "SLHA",
-      "adopts_safmr": true
-    },
-    "63128": {
-      "authority": "City of St. Louis Housing Authority (SLHA)",
-      "authorityShort": "SLHA",
-      "adopts_safmr": true
-    },
-    "63130": {
-      "authority": "City of St. Louis Housing Authority (SLHA)",
-      "authorityShort": "SLHA",
-      "adopts_safmr": true
-    },
-    "63112": {
-      "authority": "City of St. Louis Housing Authority (SLHA)",
-      "authorityShort": "SLHA",
-      "adopts_safmr": true
-    },
-    "63139": {
-      "authority": "City of St. Louis Housing Authority (SLHA)",
-      "authorityShort": "SLHA",
-      "adopts_safmr": true
-    },
-    "63141": {
-      "authority": "City of St. Louis Housing Authority (SLHA)",
-      "authorityShort": "SLHA",
-      "adopts_safmr": true
-    },
-    "63118": {
-      "authority": "City of St. Louis Housing Authority (SLHA)",
-      "authorityShort": "SLHA",
-      "adopts_safmr": true
-    },
-    "63005": {
-      "authority": "City of St. Louis Housing Authority (SLHA)",
-      "authorityShort": "SLHA",
-      "adopts_safmr": true
-    },
-    "63106": {
-      "authority": "City of St. Louis Housing Authority (SLHA)",
-      "authorityShort": "SLHA",
-      "adopts_safmr": true
-    },
-    "63107": {
-      "authority": "City of St. Louis Housing Authority (SLHA)",
-      "authorityShort": "SLHA",
-      "adopts_safmr": true
-    },
-    "63103": {
-      "authority": "City of St. Louis Housing Authority (SLHA)",
-      "authorityShort": "SLHA",
-      "adopts_safmr": true
-    },
-    "63074": {
-      "authority": "City of St. Louis Housing Authority (SLHA)",
-      "authorityShort": "SLHA",
-      "adopts_safmr": true
-    },
-    "63034": {
-      "authority": "City of St. Louis Housing Authority (SLHA)",
-      "authorityShort": "SLHA",
-      "adopts_safmr": true
-    },
-    "63104": {
-      "authority": "City of St. Louis Housing Authority (SLHA)",
-      "authorityShort": "SLHA",
-      "adopts_safmr": true
-    },
-    "63129": {
-      "authority": "City of St. Louis Housing Authority (SLHA)",
-      "authorityShort": "SLHA",
-      "adopts_safmr": true
-    },
-    "63042": {
-      "authority": "City of St. Louis Housing Authority (SLHA)",
-      "authorityShort": "SLHA",
-      "adopts_safmr": true
-    },
-    "63121": {
-      "authority": "City of St. Louis Housing Authority (SLHA)",
-      "authorityShort": "SLHA",
-      "adopts_safmr": true
-    },
-    "63131": {
-      "authority": "City of St. Louis Housing Authority (SLHA)",
-      "authorityShort": "SLHA",
-      "adopts_safmr": true
-    },
-    "63021": {
-      "authority": "City of St. Louis Housing Authority (SLHA)",
-      "authorityShort": "SLHA",
-      "adopts_safmr": true
-    },
-    "63122": {
-      "authority": "City of St. Louis Housing Authority (SLHA)",
-      "authorityShort": "SLHA",
-      "adopts_safmr": true
-    },
-    "63111": {
-      "authority": "City of St. Louis Housing Authority (SLHA)",
-      "authorityShort": "SLHA",
-      "adopts_safmr": true
-    },
-    "63125": {
-      "authority": "City of St. Louis Housing Authority (SLHA)",
-      "authorityShort": "SLHA",
-      "adopts_safmr": true
-    },
-    "63113": {
-      "authority": "City of St. Louis Housing Authority (SLHA)",
-      "authorityShort": "SLHA",
-      "adopts_safmr": true
-    },
-    "63123": {
-      "authority": "City of St. Louis Housing Authority (SLHA)",
-      "authorityShort": "SLHA",
-      "adopts_safmr": true
-    },
-    "63102": {
-      "authority": "City of St. Louis Housing Authority (SLHA)",
-      "authorityShort": "SLHA",
-      "adopts_safmr": true
-    },
-    "63136": {
-      "authority": "City of St. Louis Housing Authority (SLHA)",
-      "authorityShort": "SLHA",
-      "adopts_safmr": true
-    },
-    "63108": {
-      "authority": "City of St. Louis Housing Authority (SLHA)",
-      "authorityShort": "SLHA",
-      "adopts_safmr": true
-    },
-    "63133": {
-      "authority": "City of St. Louis Housing Authority (SLHA)",
-      "authorityShort": "SLHA",
-      "adopts_safmr": true
-    },
     "63025": {
-      "authority": "City of St. Louis Housing Authority (SLHA)",
-      "authorityShort": "SLHA",
-      "adopts_safmr": true
-    },
-    "63031": {
-      "authority": "City of St. Louis Housing Authority (SLHA)",
-      "authorityShort": "SLHA",
-      "adopts_safmr": true
-    },
-    "63109": {
-      "authority": "City of St. Louis Housing Authority (SLHA)",
-      "authorityShort": "SLHA",
-      "adopts_safmr": true
-    },
-    "63115": {
-      "authority": "City of St. Louis Housing Authority (SLHA)",
-      "authorityShort": "SLHA",
-      "adopts_safmr": true
-    },
-    "63132": {
-      "authority": "City of St. Louis Housing Authority (SLHA)",
-      "authorityShort": "SLHA",
-      "adopts_safmr": true
-    },
-    "63033": {
-      "authority": "City of St. Louis Housing Authority (SLHA)",
-      "authorityShort": "SLHA",
-      "adopts_safmr": true
-    },
-    "63105": {
-      "authority": "City of St. Louis Housing Authority (SLHA)",
-      "authorityShort": "SLHA",
-      "adopts_safmr": true
-    },
-    "63110": {
-      "authority": "City of St. Louis Housing Authority (SLHA)",
-      "authorityShort": "SLHA",
-      "adopts_safmr": true
-    },
-    "63138": {
-      "authority": "City of St. Louis Housing Authority (SLHA)",
-      "authorityShort": "SLHA",
-      "adopts_safmr": true
-    },
-    "63146": {
-      "authority": "City of St. Louis Housing Authority (SLHA)",
-      "authorityShort": "SLHA",
-      "adopts_safmr": true
-    },
-    "63017": {
-      "authority": "City of St. Louis Housing Authority (SLHA)",
-      "authorityShort": "SLHA",
-      "adopts_safmr": true
-    },
-    "63140": {
       "authority": "City of St. Louis Housing Authority (SLHA)",
       "authorityShort": "SLHA",
       "adopts_safmr": true
@@ -1728,37 +1498,32 @@ const PAYMENT_DATA = {
       "authorityShort": "SLHA",
       "adopts_safmr": true
     },
-    "63043": {
+    "63103": {
       "authority": "City of St. Louis Housing Authority (SLHA)",
       "authorityShort": "SLHA",
       "adopts_safmr": true
     },
-    "63143": {
+    "63044": {
       "authority": "City of St. Louis Housing Authority (SLHA)",
       "authorityShort": "SLHA",
       "adopts_safmr": true
     },
-    "63040": {
+    "63140": {
       "authority": "City of St. Louis Housing Authority (SLHA)",
       "authorityShort": "SLHA",
       "adopts_safmr": true
     },
-    "63088": {
+    "63074": {
       "authority": "City of St. Louis Housing Authority (SLHA)",
       "authorityShort": "SLHA",
       "adopts_safmr": true
     },
-    "63119": {
+    "63112": {
       "authority": "City of St. Louis Housing Authority (SLHA)",
       "authorityShort": "SLHA",
       "adopts_safmr": true
     },
-    "63101": {
-      "authority": "City of St. Louis Housing Authority (SLHA)",
-      "authorityShort": "SLHA",
-      "adopts_safmr": true
-    },
-    "63120": {
+    "63134": {
       "authority": "City of St. Louis Housing Authority (SLHA)",
       "authorityShort": "SLHA",
       "adopts_safmr": true
@@ -1768,7 +1533,52 @@ const PAYMENT_DATA = {
       "authorityShort": "SLHA",
       "adopts_safmr": true
     },
-    "63137": {
+    "63120": {
+      "authority": "City of St. Louis Housing Authority (SLHA)",
+      "authorityShort": "SLHA",
+      "adopts_safmr": true
+    },
+    "63042": {
+      "authority": "City of St. Louis Housing Authority (SLHA)",
+      "authorityShort": "SLHA",
+      "adopts_safmr": true
+    },
+    "63131": {
+      "authority": "City of St. Louis Housing Authority (SLHA)",
+      "authorityShort": "SLHA",
+      "adopts_safmr": true
+    },
+    "63040": {
+      "authority": "City of St. Louis Housing Authority (SLHA)",
+      "authorityShort": "SLHA",
+      "adopts_safmr": true
+    },
+    "63146": {
+      "authority": "City of St. Louis Housing Authority (SLHA)",
+      "authorityShort": "SLHA",
+      "adopts_safmr": true
+    },
+    "63129": {
+      "authority": "City of St. Louis Housing Authority (SLHA)",
+      "authorityShort": "SLHA",
+      "adopts_safmr": true
+    },
+    "63110": {
+      "authority": "City of St. Louis Housing Authority (SLHA)",
+      "authorityShort": "SLHA",
+      "adopts_safmr": true
+    },
+    "63005": {
+      "authority": "City of St. Louis Housing Authority (SLHA)",
+      "authorityShort": "SLHA",
+      "adopts_safmr": true
+    },
+    "63141": {
+      "authority": "City of St. Louis Housing Authority (SLHA)",
+      "authorityShort": "SLHA",
+      "adopts_safmr": true
+    },
+    "63109": {
       "authority": "City of St. Louis Housing Authority (SLHA)",
       "authorityShort": "SLHA",
       "adopts_safmr": true
@@ -1778,12 +1588,202 @@ const PAYMENT_DATA = {
       "authorityShort": "SLHA",
       "adopts_safmr": true
     },
-    "63114": {
+    "63108": {
+      "authority": "City of St. Louis Housing Authority (SLHA)",
+      "authorityShort": "SLHA",
+      "adopts_safmr": true
+    },
+    "63143": {
+      "authority": "City of St. Louis Housing Authority (SLHA)",
+      "authorityShort": "SLHA",
+      "adopts_safmr": true
+    },
+    "63011": {
+      "authority": "City of St. Louis Housing Authority (SLHA)",
+      "authorityShort": "SLHA",
+      "adopts_safmr": true
+    },
+    "63105": {
+      "authority": "City of St. Louis Housing Authority (SLHA)",
+      "authorityShort": "SLHA",
+      "adopts_safmr": true
+    },
+    "63126": {
+      "authority": "City of St. Louis Housing Authority (SLHA)",
+      "authorityShort": "SLHA",
+      "adopts_safmr": true
+    },
+    "63122": {
       "authority": "City of St. Louis Housing Authority (SLHA)",
       "authorityShort": "SLHA",
       "adopts_safmr": true
     },
     "63026": {
+      "authority": "City of St. Louis Housing Authority (SLHA)",
+      "authorityShort": "SLHA",
+      "adopts_safmr": true
+    },
+    "63118": {
+      "authority": "City of St. Louis Housing Authority (SLHA)",
+      "authorityShort": "SLHA",
+      "adopts_safmr": true
+    },
+    "63123": {
+      "authority": "City of St. Louis Housing Authority (SLHA)",
+      "authorityShort": "SLHA",
+      "adopts_safmr": true
+    },
+    "63101": {
+      "authority": "City of St. Louis Housing Authority (SLHA)",
+      "authorityShort": "SLHA",
+      "adopts_safmr": true
+    },
+    "63114": {
+      "authority": "City of St. Louis Housing Authority (SLHA)",
+      "authorityShort": "SLHA",
+      "adopts_safmr": true
+    },
+    "63017": {
+      "authority": "City of St. Louis Housing Authority (SLHA)",
+      "authorityShort": "SLHA",
+      "adopts_safmr": true
+    },
+    "63117": {
+      "authority": "City of St. Louis Housing Authority (SLHA)",
+      "authorityShort": "SLHA",
+      "adopts_safmr": true
+    },
+    "63121": {
+      "authority": "City of St. Louis Housing Authority (SLHA)",
+      "authorityShort": "SLHA",
+      "adopts_safmr": true
+    },
+    "63104": {
+      "authority": "City of St. Louis Housing Authority (SLHA)",
+      "authorityShort": "SLHA",
+      "adopts_safmr": true
+    },
+    "63113": {
+      "authority": "City of St. Louis Housing Authority (SLHA)",
+      "authorityShort": "SLHA",
+      "adopts_safmr": true
+    },
+    "63128": {
+      "authority": "City of St. Louis Housing Authority (SLHA)",
+      "authorityShort": "SLHA",
+      "adopts_safmr": true
+    },
+    "63139": {
+      "authority": "City of St. Louis Housing Authority (SLHA)",
+      "authorityShort": "SLHA",
+      "adopts_safmr": true
+    },
+    "63111": {
+      "authority": "City of St. Louis Housing Authority (SLHA)",
+      "authorityShort": "SLHA",
+      "adopts_safmr": true
+    },
+    "63119": {
+      "authority": "City of St. Louis Housing Authority (SLHA)",
+      "authorityShort": "SLHA",
+      "adopts_safmr": true
+    },
+    "63088": {
+      "authority": "City of St. Louis Housing Authority (SLHA)",
+      "authorityShort": "SLHA",
+      "adopts_safmr": true
+    },
+    "63106": {
+      "authority": "City of St. Louis Housing Authority (SLHA)",
+      "authorityShort": "SLHA",
+      "adopts_safmr": true
+    },
+    "63138": {
+      "authority": "City of St. Louis Housing Authority (SLHA)",
+      "authorityShort": "SLHA",
+      "adopts_safmr": true
+    },
+    "63137": {
+      "authority": "City of St. Louis Housing Authority (SLHA)",
+      "authorityShort": "SLHA",
+      "adopts_safmr": true
+    },
+    "63130": {
+      "authority": "City of St. Louis Housing Authority (SLHA)",
+      "authorityShort": "SLHA",
+      "adopts_safmr": true
+    },
+    "63033": {
+      "authority": "City of St. Louis Housing Authority (SLHA)",
+      "authorityShort": "SLHA",
+      "adopts_safmr": true
+    },
+    "63102": {
+      "authority": "City of St. Louis Housing Authority (SLHA)",
+      "authorityShort": "SLHA",
+      "adopts_safmr": true
+    },
+    "63125": {
+      "authority": "City of St. Louis Housing Authority (SLHA)",
+      "authorityShort": "SLHA",
+      "adopts_safmr": true
+    },
+    "63107": {
+      "authority": "City of St. Louis Housing Authority (SLHA)",
+      "authorityShort": "SLHA",
+      "adopts_safmr": true
+    },
+    "63133": {
+      "authority": "City of St. Louis Housing Authority (SLHA)",
+      "authorityShort": "SLHA",
+      "adopts_safmr": true
+    },
+    "63136": {
+      "authority": "City of St. Louis Housing Authority (SLHA)",
+      "authorityShort": "SLHA",
+      "adopts_safmr": true
+    },
+    "63116": {
+      "authority": "City of St. Louis Housing Authority (SLHA)",
+      "authorityShort": "SLHA",
+      "adopts_safmr": true
+    },
+    "63034": {
+      "authority": "City of St. Louis Housing Authority (SLHA)",
+      "authorityShort": "SLHA",
+      "adopts_safmr": true
+    },
+    "63115": {
+      "authority": "City of St. Louis Housing Authority (SLHA)",
+      "authorityShort": "SLHA",
+      "adopts_safmr": true
+    },
+    "63031": {
+      "authority": "City of St. Louis Housing Authority (SLHA)",
+      "authorityShort": "SLHA",
+      "adopts_safmr": true
+    },
+    "63135": {
+      "authority": "City of St. Louis Housing Authority (SLHA)",
+      "authorityShort": "SLHA",
+      "adopts_safmr": true
+    },
+    "63043": {
+      "authority": "City of St. Louis Housing Authority (SLHA)",
+      "authorityShort": "SLHA",
+      "adopts_safmr": true
+    },
+    "63132": {
+      "authority": "City of St. Louis Housing Authority (SLHA)",
+      "authorityShort": "SLHA",
+      "adopts_safmr": true
+    },
+    "63021": {
+      "authority": "City of St. Louis Housing Authority (SLHA)",
+      "authorityShort": "SLHA",
+      "adopts_safmr": true
+    },
+    "63147": {
       "authority": "City of St. Louis Housing Authority (SLHA)",
       "authorityShort": "SLHA",
       "adopts_safmr": true
@@ -2474,145 +2474,12 @@ const PAYMENT_DATA = {
     "year": 2026,
     "label": "HUD Small Area FMR 2026",
     "byZip": {
-      "63119": [
-        1000,
-        1050,
-        1280,
-        1650,
-        1900
-      ],
-      "63143": [
-        790,
-        820,
-        1010,
-        1300,
-        1500
-      ],
-      "63368": [
-        1230,
-        1280,
-        1570,
-        2020,
-        2340
-      ],
-      "63044": [
-        900,
-        940,
-        1150,
-        1480,
-        1710
-      ],
-      "63031": [
-        1130,
-        1180,
-        1440,
-        1850,
-        2140
-      ],
-      "63126": [
-        980,
-        1020,
-        1250,
-        1610,
-        1860
-      ],
-      "63109": [
-        970,
-        1010,
-        1240,
-        1600,
-        1840
-      ],
-      "63116": [
-        920,
-        960,
-        1170,
-        1510,
-        1740
-      ],
-      "63033": [
-        980,
-        1020,
-        1250,
-        1610,
-        1860
-      ],
-      "63146": [
-        1220,
-        1270,
-        1550,
-        2000,
-        2310
-      ],
-      "63120": [
-        810,
-        840,
-        1030,
-        1330,
-        1530
-      ],
-      "63133": [
-        910,
-        950,
-        1160,
-        1490,
-        1730
-      ],
-      "63011": [
-        1420,
-        1480,
-        1810,
-        2330,
-        2690
-      ],
-      "63130": [
-        1070,
-        1110,
-        1360,
-        1750,
-        2020
-      ],
-      "63132": [
-        1150,
-        1190,
-        1460,
-        1880,
-        2170
-      ],
-      "63025": [
-        1070,
-        1120,
+      "63367": [
+        1320,
         1370,
-        1760,
-        2040
-      ],
-      "63113": [
-        870,
-        910,
-        1110,
-        1430,
-        1650
-      ],
-      "63125": [
-        870,
-        910,
-        1110,
-        1430,
-        1650
-      ],
-      "63118": [
-        910,
-        950,
-        1160,
-        1490,
-        1730
-      ],
-      "63005": [
-        1310,
-        1360,
-        1670,
-        2150,
-        2480
+        1680,
+        2160,
+        2500
       ],
       "63144": [
         1290,
@@ -2621,195 +2488,6 @@ const PAYMENT_DATA = {
         2110,
         2440
       ],
-      "63088": [
-        1110,
-        1160,
-        1420,
-        1830,
-        2110
-      ],
-      "63131": [
-        1440,
-        1490,
-        1830,
-        2360,
-        2720
-      ],
-      "63043": [
-        1050,
-        1090,
-        1340,
-        1720,
-        1990
-      ],
-      "63042": [
-        870,
-        910,
-        1110,
-        1430,
-        1650
-      ],
-      "63138": [
-        930,
-        970,
-        1190,
-        1530,
-        1770
-      ],
-      "63301": [
-        960,
-        1000,
-        1220,
-        1570,
-        1810
-      ],
-      "63303": [
-        1170,
-        1220,
-        1490,
-        1920,
-        2220
-      ],
-      "63367": [
-        1320,
-        1370,
-        1680,
-        2160,
-        2500
-      ],
-      "63376": [
-        1060,
-        1100,
-        1350,
-        1740,
-        2010
-      ],
-      "63304": [
-        1360,
-        1410,
-        1730,
-        2230,
-        2570
-      ],
-      "63140": [
-        760,
-        800,
-        990,
-        1270,
-        1480
-      ],
-      "63017": [
-        1340,
-        1400,
-        1710,
-        2200,
-        2540
-      ],
-      "63105": [
-        1360,
-        1410,
-        1730,
-        2230,
-        2570
-      ],
-      "63127": [
-        1010,
-        1050,
-        1290,
-        1660,
-        1920
-      ],
-      "63110": [
-        1130,
-        1180,
-        1440,
-        1850,
-        2140
-      ],
-      "63106": [
-        760,
-        800,
-        990,
-        1270,
-        1480
-      ],
-      "63114": [
-        990,
-        1030,
-        1260,
-        1620,
-        1870
-      ],
-      "63141": [
-        1280,
-        1330,
-        1630,
-        2100,
-        2420
-      ],
-      "63034": [
-        1440,
-        1490,
-        1830,
-        2360,
-        2720
-      ],
-      "63121": [
-        870,
-        910,
-        1110,
-        1430,
-        1650
-      ],
-      "63102": [
-        1000,
-        1050,
-        1280,
-        1650,
-        1900
-      ],
-      "63139": [
-        1050,
-        1090,
-        1340,
-        1720,
-        1990
-      ],
-      "63112": [
-        890,
-        930,
-        1140,
-        1470,
-        1700
-      ],
-      "63147": [
-        860,
-        890,
-        1090,
-        1400,
-        1620
-      ],
-      "63135": [
-        1010,
-        1050,
-        1290,
-        1660,
-        1920
-      ],
-      "63117": [
-        1070,
-        1110,
-        1360,
-        1750,
-        2020
-      ],
-      "63366": [
-        1090,
-        1140,
-        1390,
-        1790,
-        2070
-      ],
       "63122": [
         1110,
         1160,
@@ -2817,89 +2495,19 @@ const PAYMENT_DATA = {
         1830,
         2110
       ],
-      "63074": [
-        860,
-        890,
-        1090,
-        1400,
-        1620
-      ],
-      "63124": [
-        1440,
-        1490,
-        1830,
-        2360,
-        2720
-      ],
-      "63101": [
-        1150,
-        1190,
-        1460,
-        1880,
-        2170
-      ],
-      "63108": [
+      "63011": [
         1420,
         1480,
         1810,
         2330,
         2690
       ],
-      "63104": [
-        1040,
-        1090,
-        1330,
-        1710,
-        1980
-      ],
-      "63021": [
-        1130,
-        1180,
-        1440,
-        1850,
-        2140
-      ],
-      "63385": [
-        1080,
-        1130,
-        1380,
-        1780,
-        2050
-      ],
-      "63107": [
-        810,
-        840,
-        1030,
-        1330,
-        1530
-      ],
-      "63123": [
-        960,
-        1000,
-        1230,
-        1580,
-        1830
-      ],
-      "63137": [
-        920,
-        960,
-        1170,
-        1510,
-        1740
-      ],
-      "63128": [
-        960,
-        1000,
-        1220,
-        1570,
-        1810
-      ],
-      "63348": [
-        1370,
-        1430,
-        1750,
-        2250,
-        2600
+      "63044": [
+        900,
+        940,
+        1150,
+        1480,
+        1710
       ],
       "63115": [
         830,
@@ -2908,6 +2516,27 @@ const PAYMENT_DATA = {
         1360,
         1580
       ],
+      "63140": [
+        760,
+        800,
+        990,
+        1270,
+        1480
+      ],
+      "63074": [
+        860,
+        890,
+        1090,
+        1400,
+        1620
+      ],
+      "63125": [
+        870,
+        910,
+        1110,
+        1430,
+        1650
+      ],
       "63129": [
         940,
         980,
@@ -2915,26 +2544,40 @@ const PAYMENT_DATA = {
         1540,
         1790
       ],
-      "63040": [
-        1270,
-        1320,
-        1620,
-        2090,
-        2410
+      "63119": [
+        1000,
+        1050,
+        1280,
+        1650,
+        1900
       ],
-      "63136": [
-        860,
-        900,
-        1100,
-        1420,
-        1640
+      "63385": [
+        1080,
+        1130,
+        1380,
+        1780,
+        2050
       ],
-      "63111": [
-        770,
-        800,
-        990,
-        1270,
-        1480
+      "63116": [
+        920,
+        960,
+        1170,
+        1510,
+        1740
+      ],
+      "63021": [
+        1130,
+        1180,
+        1440,
+        1850,
+        2140
+      ],
+      "63121": [
+        870,
+        910,
+        1110,
+        1430,
+        1650
       ],
       "63134": [
         1000,
@@ -2943,12 +2586,369 @@ const PAYMENT_DATA = {
         1630,
         1890
       ],
+      "63118": [
+        910,
+        950,
+        1160,
+        1490,
+        1730
+      ],
+      "63143": [
+        790,
+        820,
+        1010,
+        1300,
+        1500
+      ],
+      "63109": [
+        970,
+        1010,
+        1240,
+        1600,
+        1840
+      ],
+      "63141": [
+        1280,
+        1330,
+        1630,
+        2100,
+        2420
+      ],
+      "63102": [
+        1000,
+        1050,
+        1280,
+        1650,
+        1900
+      ],
+      "63005": [
+        1310,
+        1360,
+        1670,
+        2150,
+        2480
+      ],
+      "63366": [
+        1090,
+        1140,
+        1390,
+        1790,
+        2070
+      ],
+      "63137": [
+        920,
+        960,
+        1170,
+        1510,
+        1740
+      ],
+      "63043": [
+        1050,
+        1090,
+        1340,
+        1720,
+        1990
+      ],
+      "63126": [
+        980,
+        1020,
+        1250,
+        1610,
+        1860
+      ],
+      "63108": [
+        1420,
+        1480,
+        1810,
+        2330,
+        2690
+      ],
+      "63304": [
+        1360,
+        1410,
+        1730,
+        2230,
+        2570
+      ],
+      "63120": [
+        810,
+        840,
+        1030,
+        1330,
+        1530
+      ],
+      "63033": [
+        980,
+        1020,
+        1250,
+        1610,
+        1860
+      ],
+      "63017": [
+        1340,
+        1400,
+        1710,
+        2200,
+        2540
+      ],
+      "63042": [
+        870,
+        910,
+        1110,
+        1430,
+        1650
+      ],
+      "63105": [
+        1360,
+        1410,
+        1730,
+        2230,
+        2570
+      ],
+      "63114": [
+        990,
+        1030,
+        1260,
+        1620,
+        1870
+      ],
+      "63088": [
+        1110,
+        1160,
+        1420,
+        1830,
+        2110
+      ],
+      "63303": [
+        1170,
+        1220,
+        1490,
+        1920,
+        2220
+      ],
+      "63101": [
+        1150,
+        1190,
+        1460,
+        1880,
+        2170
+      ],
+      "63146": [
+        1220,
+        1270,
+        1550,
+        2000,
+        2310
+      ],
+      "63025": [
+        1070,
+        1120,
+        1370,
+        1760,
+        2040
+      ],
+      "63117": [
+        1070,
+        1110,
+        1360,
+        1750,
+        2020
+      ],
+      "63113": [
+        870,
+        910,
+        1110,
+        1430,
+        1650
+      ],
+      "63132": [
+        1150,
+        1190,
+        1460,
+        1880,
+        2170
+      ],
+      "63368": [
+        1230,
+        1280,
+        1570,
+        2020,
+        2340
+      ],
+      "63147": [
+        860,
+        890,
+        1090,
+        1400,
+        1620
+      ],
+      "63376": [
+        1060,
+        1100,
+        1350,
+        1740,
+        2010
+      ],
+      "63123": [
+        960,
+        1000,
+        1230,
+        1580,
+        1830
+      ],
       "63103": [
         1030,
         1070,
         1310,
         1690,
         1950
+      ],
+      "63348": [
+        1370,
+        1430,
+        1750,
+        2250,
+        2600
+      ],
+      "63138": [
+        930,
+        970,
+        1190,
+        1530,
+        1770
+      ],
+      "63136": [
+        860,
+        900,
+        1100,
+        1420,
+        1640
+      ],
+      "63031": [
+        1130,
+        1180,
+        1440,
+        1850,
+        2140
+      ],
+      "63127": [
+        1010,
+        1050,
+        1290,
+        1660,
+        1920
+      ],
+      "63112": [
+        890,
+        930,
+        1140,
+        1470,
+        1700
+      ],
+      "63133": [
+        910,
+        950,
+        1160,
+        1490,
+        1730
+      ],
+      "63104": [
+        1040,
+        1090,
+        1330,
+        1710,
+        1980
+      ],
+      "63106": [
+        760,
+        800,
+        990,
+        1270,
+        1480
+      ],
+      "63124": [
+        1440,
+        1490,
+        1830,
+        2360,
+        2720
+      ],
+      "63128": [
+        960,
+        1000,
+        1220,
+        1570,
+        1810
+      ],
+      "63130": [
+        1070,
+        1110,
+        1360,
+        1750,
+        2020
+      ],
+      "63040": [
+        1270,
+        1320,
+        1620,
+        2090,
+        2410
+      ],
+      "63135": [
+        1010,
+        1050,
+        1290,
+        1660,
+        1920
+      ],
+      "63107": [
+        810,
+        840,
+        1030,
+        1330,
+        1530
+      ],
+      "63111": [
+        770,
+        800,
+        990,
+        1270,
+        1480
+      ],
+      "63034": [
+        1440,
+        1490,
+        1830,
+        2360,
+        2720
+      ],
+      "63301": [
+        960,
+        1000,
+        1220,
+        1570,
+        1810
+      ],
+      "63139": [
+        1050,
+        1090,
+        1340,
+        1720,
+        1990
+      ],
+      "63131": [
+        1440,
+        1490,
+        1830,
+        2360,
+        2720
+      ],
+      "63110": [
+        1130,
+        1180,
+        1440,
+        1850,
+        2140
       ],
       "63026": [
         960,
@@ -2963,7 +2963,7 @@ const PAYMENT_DATA = {
     "2027": {
       "label": "2027 (projected)",
       "source": "HUD Small Area FMR FY2027",
-      "note": "Provisional: the city/county had not published official 2027 payment standards as of the build date. These are HUD's FY2027 Small Area FMRs, which the authority has historically adopted within ~0-2%. The 5-bedroom figure is derived as 1.15x the 4-bedroom, per HUD's own formula."
+      "note": "SLHA has ADOPTED its 2027 payment standards (Resolution No. 3080, board meeting Oct 22 2026, effective Jan 1 2027; HUD confirmed an across-the-board increase). The exact per-ZIP schedule is not published online yet, so the figures shown are HUD's FY2027 Small Area FMRs \u2014 what SLHA adopts. Its 2026 standards tracked the FY2026 SAFMR within ~2% (not always to the dollar; up to ~$50), so treat these as a close projection until the official table is posted. The 5-bedroom figure is derived as 1.15x the 4-bedroom, per HUD's own formula."
     }
   }
 };
